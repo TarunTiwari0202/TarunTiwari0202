@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-087E8B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tarun-analytics-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarun-t-2a81542b2/)
-[![Email](https://img.shields.io/badge/Email-Contact-34495E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarun.tiwari22005@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-34495E?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=tarun.tiwari22005%40gmail.com)
 [![X](https://img.shields.io/badge/X-Follow-24292F?style=for-the-badge&logo=x&logoColor=white)](https://x.com/TarunTiwar22005)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;pause=1800&amp;color=159A9C&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=36&amp;lines=From+raw+data+to+actionable+insights;Connecting+analytics+with+business+strategy" alt="Connecting analytics with business strategy"/>
