@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-087E8B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tarun-tiwari-analytics.remotehobby18.chatgpt.site)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-087E8B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tarun-analytics-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarun-t-2a81542b2/)
 [![Email](https://img.shields.io/badge/Email-Contact-34495E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarun.tiwari22005@gmail.com)
 [![X](https://img.shields.io/badge/X-Follow-24292F?style=for-the-badge&logo=x&logoColor=white)](https://x.com/TarunTiwar22005)
@@ -65,6 +65,6 @@ MBA student focused on translating complex datasets into clear business insights
 
 **Explore the data. Understand the business. Make better decisions.**
 
-[View portfolio](https://tarun-tiwari-analytics.remotehobby18.chatgpt.site) · [All repositories](https://github.com/TarunTiwari0202?tab=repositories)
+[View portfolio](https://tarun-analytics-portfolio.vercel.app) · [All repositories](https://github.com/TarunTiwari0202?tab=repositories)
 
 </div>
